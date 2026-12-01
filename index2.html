@@ -1,0 +1,1037 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Shri Soran Singh Tent, DJ & Light House – Etah</title>
+    <style>
+      :root {
+        --bg: #fff7ea;
+        --card: #fff;
+        --text: #2b1a12;
+        --muted: #6d5a4b;
+        --accent: #b3261e;
+        --gold: #e0a122;
+        --line: #efdfc6;
+        --h1: #4a0d0a;
+        --h2: #a11d16;
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+          --bg: #150d0a;
+          --card: #23150f;
+          --text: #f7eadb;
+          --muted: #c9b29c;
+          --accent: #ff7366;
+          --gold: #f4bb42;
+          --line: #3b281c;
+          --h1: #2a0605;
+          --h2: #7e150f;
+          color-scheme: dark;
+        }
+      }
+      :root[data-theme="dark"] {
+        --bg: #150d0a;
+        --card: #23150f;
+        --text: #f7eadb;
+        --muted: #c9b29c;
+        --accent: #ff7366;
+        --gold: #f4bb42;
+        --line: #3b281c;
+        --h1: #2a0605;
+        --h2: #7e150f;
+        color-scheme: dark;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-padding-top: 70px;
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family:
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          "Noto Sans Devanagari",
+          sans-serif;
+        line-height: 1.65;
+      }
+      .wrap {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 0 18px;
+      }
+      nav {
+        position: sticky;
+        top: env(safe-area-inset-top, 0px);
+        z-index: 20;
+        background: var(--h1);
+        color: #fff;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      }
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0 0 auto;
+        height: env(safe-area-inset-top, 0px);
+        background: var(--h1);
+        z-index: 30;
+      }
+      nav .wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 58px;
+        gap: 10px;
+      }
+      nav b {
+        font-size: 0.95rem;
+        color: #f7d27a;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      nav .r {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+      }
+      nav a.lk {
+        color: #fff;
+        text-decoration: none;
+        font-size: 0.9rem;
+        opacity: 0.9;
+      }
+      .lang {
+        display: flex;
+        border: 1.5px solid #f7d27a;
+        border-radius: 999px;
+        overflow: hidden;
+      }
+      .lang button {
+        background: none;
+        border: 0;
+        color: #f7d27a;
+        padding: 6px 12px;
+        font-weight: 700;
+        cursor: pointer;
+        font-size: 0.85rem;
+      }
+      .lang button.on {
+        background: #f7d27a;
+        color: #3a1608;
+      }
+      .hero {
+        position: relative;
+        overflow: hidden;
+        background: radial-gradient(circle at 50% 0, var(--h2), var(--h1) 70%);
+        color: #fff;
+        text-align: center;
+        padding: 70px 0 90px;
+      }
+      .beam {
+        position: absolute;
+        top: -40px;
+        width: 140px;
+        height: 520px;
+        background: linear-gradient(#ffd97a88, transparent);
+        filter: blur(12px);
+        transform-origin: top center;
+        animation: sw 6s ease-in-out infinite alternate;
+        opacity: 0.55;
+      }
+      .beam:nth-child(1) {
+        left: 6%;
+        animation-delay: 0s;
+      }
+      .beam:nth-child(2) {
+        left: 30%;
+        background: linear-gradient(#ff8fb088, transparent);
+        animation-delay: -2s;
+      }
+      .beam:nth-child(3) {
+        right: 30%;
+        background: linear-gradient(#8fd0ff88, transparent);
+        animation-delay: -4s;
+      }
+      .beam:nth-child(4) {
+        right: 6%;
+        animation-delay: -1s;
+      }
+      @keyframes sw {
+        from {
+          transform: rotate(-22deg);
+        }
+        to {
+          transform: rotate(22deg);
+        }
+      }
+      .hero .wrap {
+        position: relative;
+      }
+      .tag {
+        display: inline-block;
+        border: 1px solid #f7d27a;
+        color: #f7d27a;
+        border-radius: 999px;
+        padding: 4px 16px;
+        font-size: 0.78rem;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+      }
+      .hero h1 {
+        font-size: clamp(2rem, 7vw, 3.6rem);
+        margin: 16px 0 8px;
+        line-height: 1.15;
+      }
+      .hero h1 span {
+        color: #f7d27a;
+      }
+      .hero p {
+        max-width: 620px;
+        margin: 0 auto 28px;
+        font-size: 1.05rem;
+        opacity: 0.95;
+      }
+      .btns {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      .btn {
+        padding: 14px 28px;
+        border-radius: 999px;
+        font-weight: 700;
+        text-decoration: none;
+        display: inline-block;
+      }
+      .b1 {
+        background: linear-gradient(#ffd36b, #e0a122);
+        color: #3a1608;
+        box-shadow: 0 6px 20px rgba(224, 161, 34, 0.4);
+      }
+      .b2 {
+        border: 2px solid #fff;
+        color: #fff;
+      }
+      .strip {
+        background: var(--gold);
+        color: #3a1608;
+        font-weight: 700;
+        overflow: hidden;
+        white-space: nowrap;
+        padding: 9px 0;
+      }
+      .strip div {
+        display: inline-block;
+        padding-left: 100%;
+        animation: mq 28s linear infinite;
+      }
+      @keyframes mq {
+        to {
+          transform: translateX(-100%);
+        }
+      }
+      section {
+        padding: 56px 0;
+      }
+      h2 {
+        text-align: center;
+        font-size: clamp(1.6rem, 4vw, 2.2rem);
+        margin: 0 0 6px;
+      }
+      h2::after {
+        content: "";
+        display: block;
+        width: 70px;
+        height: 4px;
+        border-radius: 4px;
+        background: var(--gold);
+        margin: 10px auto 0;
+      }
+      .sub {
+        text-align: center;
+        color: var(--muted);
+        margin: 10px 0 32px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+        gap: 18px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 26px;
+        transition:
+          transform 0.25s,
+          box-shadow 0.25s;
+        position: relative;
+        overflow: hidden;
+      }
+      .card::before {
+        content: "";
+        position: absolute;
+        inset: 0 0 auto;
+        height: 5px;
+        background: linear-gradient(90deg, var(--accent), var(--gold));
+      }
+      .card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 14px 30px rgba(0, 0, 0, 0.18);
+      }
+      .ic {
+        font-size: 2.4rem;
+      }
+      .card h3 {
+        margin: 10px 0 6px;
+        color: var(--accent);
+      }
+      .card p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+      .band {
+        background: var(--card);
+        border-block: 1px solid var(--line);
+      }
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 18px;
+        counter-reset: s;
+      }
+      .step {
+        text-align: center;
+        padding: 18px;
+      }
+      .step::before {
+        counter-increment: s;
+        content: counter(s);
+        display: grid;
+        place-items: center;
+        width: 52px;
+        height: 52px;
+        margin: 0 auto 12px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--accent), var(--gold));
+        color: #fff;
+        font-weight: 800;
+        font-size: 1.3rem;
+      }
+      .step h3 {
+        margin: 0 0 4px;
+      }
+      .step p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.93rem;
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+      }
+      .chips span {
+        background: var(--card);
+        border: 1px solid var(--line);
+        padding: 10px 18px;
+        border-radius: 999px;
+        font-weight: 600;
+      }
+      .cta {
+        background: linear-gradient(135deg, var(--h1), var(--h2));
+        color: #fff;
+        text-align: center;
+        border-radius: 24px;
+        padding: 36px 20px;
+        margin: 0 18px;
+      }
+      .cta h2 {
+        color: #fff;
+      }
+      .people {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+        gap: 18px;
+      }
+      .person {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 24px;
+        text-align: center;
+      }
+      .av {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        margin: 0 auto 10px;
+        display: grid;
+        place-items: center;
+        background: linear-gradient(135deg, var(--accent), var(--gold));
+        color: #fff;
+        font-size: 1.6rem;
+        font-weight: 700;
+      }
+      .person b {
+        display: block;
+        font-size: 1.1rem;
+      }
+      .person small {
+        color: var(--muted);
+      }
+      .person a {
+        display: block;
+        margin-top: 8px;
+        padding: 8px;
+        border-radius: 12px;
+        background: var(--bg);
+        color: var(--accent);
+        font-weight: 700;
+        text-decoration: none;
+      }
+      .addr {
+        margin-top: 26px;
+        background: var(--card);
+        border: 1px dashed var(--gold);
+        border-radius: 16px;
+        padding: 18px;
+        text-align: center;
+      }
+      footer {
+        background: var(--h1);
+        color: #e9d4b8;
+        text-align: center;
+        padding: 24px 18px;
+        font-size: 0.88rem;
+      }
+      .float {
+        position: fixed;
+        right: 14px;
+        bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+        background: linear-gradient(135deg, var(--accent), #7e150f);
+        color: #fff;
+        text-decoration: none;
+        font-weight: 700;
+        padding: 14px 22px;
+        border-radius: 999px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+        z-index: 15;
+      }
+      .gal {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 16px;
+      }
+      .tile {
+        position: relative;
+        height: 200px;
+        border-radius: 20px;
+        display: grid;
+        place-items: center;
+        font-size: 4.2rem;
+        color: #fff;
+        overflow: hidden;
+        transition: transform 0.25s;
+      }
+      .tile:hover {
+        transform: scale(1.03);
+      }
+      .tile span {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        padding: 10px 14px;
+        font-size: 0.95rem;
+        font-weight: 700;
+        background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+      }
+      .t1 {
+        background: linear-gradient(135deg, #b3261e, #e0a122);
+      }
+      .t2 {
+        background: linear-gradient(135deg, #3a1a6e, #d6336c);
+      }
+      .t3 {
+        background: linear-gradient(135deg, #0b3a63, #7a3fd1);
+      }
+      .t4 {
+        background: linear-gradient(135deg, #7e150f, #f08a24);
+      }
+      .t5 {
+        background: linear-gradient(135deg, #0e5a4a, #e0a122);
+      }
+      .t6 {
+        background: linear-gradient(135deg, #4a0d0a, #d6336c);
+      }
+      .slider {
+        position: relative;
+        height: clamp(220px, 52vw, 420px);
+        border-radius: 24px;
+        overflow: hidden;
+        box-shadow: 0 14px 34px rgba(0, 0, 0, 0.28);
+      }
+      .slide {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        transition: opacity 0.7s;
+      }
+      .slide.on {
+        opacity: 1;
+      }
+      .slide svg {
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+      .cap {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        padding: 26px 20px 16px;
+        color: #fff;
+        font-weight: 700;
+        font-size: 1.15rem;
+        background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
+      }
+      .nv {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        border: 0;
+        background: rgba(0, 0, 0, 0.45);
+        color: #fff;
+        font-size: 1.8rem;
+        line-height: 1;
+        cursor: pointer;
+      }
+      .pv {
+        left: 12px;
+      }
+      .nx {
+        right: 12px;
+      }
+      .dots {
+        position: absolute;
+        bottom: 12px;
+        right: 16px;
+        display: flex;
+        gap: 7px;
+      }
+      .dots i {
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: #fff6;
+        cursor: pointer;
+      }
+      .dots i.on {
+        background: #f7d27a;
+      }
+      .note {
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.85rem;
+        margin-top: 14px;
+      }
+      .wab {
+        background: #1faa59 !important;
+        color: #fff !important;
+      }
+      .mapb {
+        display: inline-block;
+        margin-top: 12px;
+        padding: 10px 22px;
+        border-radius: 999px;
+        background: var(--accent);
+        color: #fff;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      .float.wa {
+        right: auto;
+        left: 14px;
+        background: linear-gradient(135deg, #1faa59, #0e7a3c);
+      }
+      @media (max-width: 560px) {
+        nav a.lk {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="wrap">
+        <b>Soran Singh Tent, DJ & Light</b>
+        <div class="r">
+          <a class="lk" href="#services" data-hi="सेवाएँ">Services</a
+          ><a class="lk" href="#contact" data-hi="संपर्क">Contact</a>
+          <div class="lang">
+            <button id="en" class="on">EN</button><button id="hi">हिं</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <i class="beam"></i><i class="beam"></i><i class="beam"></i
+      ><i class="beam"></i>
+      <div class="wrap">
+        <span class="tag" data-hi="एटा · शादी · इवेंट्स"
+          >Etah · Weddings · Events</span
+        >
+        <h1><span>Shri Soran Singh</span><br />Tent, DJ & Light House</h1>
+        <p
+          data-hi="शादी-विवाह और हर तरह के फंक्शन के लिए टेंट, DJ और लाइट का पूरा इंतज़ाम। आप अपनी ज़रूरत बताइए, बाकी सब हम संभालेंगे।"
+        >
+          Complete tent, DJ and lighting solutions for weddings and every kind
+          of function. Tell us what you need, and we handle the rest.
+        </p>
+        <div class="btns">
+          <a class="btn b1" href="tel:9759257975" data-hi="📞 अभी बुक करें"
+            >📞 Book Now</a
+          ><a class="btn b2" href="#services" data-hi="सेवाएँ देखें"
+            >Explore Services</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <div class="strip">
+      <div
+        data-hi="⛺ टेंट &nbsp;•&nbsp; 🎧 DJ साउंड &nbsp;•&nbsp; 💡 लाइटिंग &nbsp;•&nbsp; 💍 शादी &nbsp;•&nbsp; 🎉 हर फंक्शन &nbsp;•&nbsp; ⛺ टेंट &nbsp;•&nbsp; 🎧 DJ साउंड &nbsp;•&nbsp; 💡 लाइटिंग &nbsp;•&nbsp; 💍 शादी &nbsp;•&nbsp; 🎉 हर फंक्शन"
+      >
+        ⛺ Tent &nbsp;•&nbsp; 🎧 DJ Sound &nbsp;•&nbsp; 💡 Lighting
+        &nbsp;•&nbsp; 💍 Weddings &nbsp;•&nbsp; 🎉 All Functions &nbsp;•&nbsp;
+        ⛺ Tent &nbsp;•&nbsp; 🎧 DJ Sound &nbsp;•&nbsp; 💡 Lighting
+        &nbsp;•&nbsp; 💍 Weddings &nbsp;•&nbsp; 🎉 All Functions
+      </div>
+    </div>
+
+    <section id="services">
+      <div class="wrap">
+        <h2 data-hi="हमारी सेवाएँ">Our Services</h2>
+        <p class="sub" data-hi="आपके हर खास मौके के लिए एक ही जगह सब कुछ">
+          Everything for your special occasion, under one roof
+        </p>
+        <div class="grid">
+          <div class="card">
+            <div class="ic">⛺</div>
+            <h3 data-hi="टेंट">Tent</h3>
+            <p
+              data-hi="शादी और हर फंक्शन के लिए मज़बूत और सुंदर टेंट की पूरी व्यवस्था।"
+            >
+              Sturdy, elegant tent arrangements for weddings and every function.
+            </p>
+          </div>
+          <div class="card">
+            <div class="ic">🎧</div>
+            <h3 data-hi="DJ साउंड">DJ Sound</h3>
+            <p data-hi="दमदार साउंड सिस्टम के साथ DJ, ताकि हर पल यादगार बने।">
+              A powerful sound system and DJ to make every moment memorable.
+            </p>
+          </div>
+          <div class="card">
+            <div class="ic">💡</div>
+            <h3 data-hi="लाइटिंग">Lighting</h3>
+            <p
+              data-hi="रंग-बिरंगी और आकर्षक लाइट्स से आपके कार्यक्रम की रौनक बढ़ाएँ।"
+            >
+              Colourful, eye-catching lights that make your event shine.
+            </p>
+          </div>
+          <div class="card">
+            <div class="ic">💍</div>
+            <h3 data-hi="शादी व अन्य फंक्शन">Weddings & Functions</h3>
+            <p data-hi="मैरिज और हर तरह के इवेंट का फुल वर्क, शुरू से अंत तक।">
+              Full work for marriages and all kinds of events, start to finish.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <h2 data-hi="हम कैसे काम करते हैं">How We Work</h2>
+        <p class="sub" data-hi="सीधा और आसान तरीका">
+          A simple, hassle-free process
+        </p>
+        <div class="steps">
+          <div class="step">
+            <h3 data-hi="ज़रूरत बताइए">Share Your Need</h3>
+            <p data-hi="कॉल करके अपनी requirement बताएँ।">
+              Call us and tell us your requirement.
+            </p>
+          </div>
+          <div class="step">
+            <h3 data-hi="प्लान तय करें">Plan Together</h3>
+            <p data-hi="आपकी ज़रूरत के हिसाब से इंतज़ाम तय होता है।">
+              We plan the setup around your needs.
+            </p>
+          </div>
+          <div class="step">
+            <h3 data-hi="पूरा सेटअप">Full Setup</h3>
+            <p data-hi="टेंट, DJ और लाइट हम लगाते हैं।">
+              We install the tent, DJ and lights.
+            </p>
+          </div>
+          <div class="step">
+            <h3 data-hi="जश्न मनाइए">Enjoy the Event</h3>
+            <p data-hi="आप बस खुशियाँ मनाइए।">
+              You just enjoy the celebration.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2 data-hi="हम किन मौकों पर काम करते हैं">Occasions We Cover</h2>
+        <p class="sub" data-hi="छोटा हो या बड़ा, हर फंक्शन हमारे लिए खास है">
+          Big or small, every function matters to us
+        </p>
+        <div class="chips">
+          <span data-hi="💍 शादी">💍 Weddings</span
+          ><span data-hi="🎊 मैरिज फंक्शन">🎊 Marriage Functions</span
+          ><span data-hi="🎂 जन्मदिन पार्टी">🎂 Birthday Parties</span
+          ><span data-hi="🪔 धार्मिक कार्यक्रम">🪔 Religious Events</span
+          ><span data-hi="🎉 अन्य सभी फंक्शन">🎉 All Other Functions</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <h2 data-hi="हमारी गैलरी">Our Gallery</h2>
+        <p class="sub" data-hi="हमारे काम की झलक">A glimpse of our work</p>
+        <div class="slider" id="sl">
+          <div class="slide on">
+            <svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#ffb347" />
+                  <stop offset="1" stop-color="#b3261e" />
+                </linearGradient>
+              </defs>
+              <rect width="800" height="400" fill="url(#g1)" />
+              <circle cx="650" cy="90" r="45" fill="#fff3c4" />
+              <rect y="320" width="800" height="80" fill="#5a1a10" />
+              <polygon
+                points="120,320 120,190 400,60 680,190 680,320"
+                fill="#fff4dc"
+              />
+              <polygon points="120,190 400,60 680,190" fill="#e0a122" />
+              <g fill="#b3261e">
+                <polygon points="120,190 190,160 190,190" />
+                <polygon points="260,190 260,120 330,190" />
+                <polygon points="400,60 470,190 330,190" />
+                <polygon points="540,190 470,190 540,120" />
+                <polygon points="680,190 610,160 610,190" />
+              </g>
+              <path d="M340 320 L400 220 L460 320Z" fill="#7e150f" />
+              <g fill="#ffd36b">
+                <circle cx="200" cy="250" r="8" />
+                <circle cx="260" cy="250" r="8" />
+                <circle cx="540" cy="250" r="8" />
+                <circle cx="600" cy="250" r="8" />
+              </g></svg
+            ><span class="cap" data-hi="शानदार टेंट सजावट"
+              >Grand Tent Setup</span
+            >
+          </div>
+          <div class="slide">
+            <svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#2a0f55" />
+                  <stop offset="1" stop-color="#d6336c" />
+                </linearGradient>
+              </defs>
+              <rect width="800" height="400" fill="url(#g2)" />
+              <g fill="#1b1030" stroke="#f7d27a" stroke-width="4">
+                <rect x="70" y="90" width="150" height="240" rx="14" />
+                <rect x="580" y="90" width="150" height="240" rx="14" />
+              </g>
+              <g fill="#3a2670" stroke="#f7d27a" stroke-width="3">
+                <circle cx="145" cy="150" r="30" />
+                <circle cx="145" cy="255" r="52" />
+                <circle cx="655" cy="150" r="30" />
+                <circle cx="655" cy="255" r="52" />
+              </g>
+              <rect
+                x="270"
+                y="210"
+                width="260"
+                height="110"
+                rx="12"
+                fill="#1b1030"
+                stroke="#f7d27a"
+                stroke-width="4"
+              />
+              <g fill="#f7d27a">
+                <circle cx="340" cy="265" r="38" />
+                <circle cx="460" cy="265" r="38" />
+              </g>
+              <g fill="#1b1030">
+                <circle cx="340" cy="265" r="10" />
+                <circle cx="460" cy="265" r="10" />
+              </g>
+              <g fill="#ff7aa8">
+                <rect x="385" y="225" width="6" height="30" />
+                <rect x="400" y="225" width="6" height="40" />
+                <rect x="415" y="225" width="6" height="25" />
+              </g>
+              <g fill="none" stroke="#fff" stroke-width="3" opacity=".6">
+                <path d="M260 70q140-50 280 0" />
+                <path d="M290 90q110-35 220 0" />
+              </g></svg
+            ><span class="cap" data-hi="DJ साउंड सिस्टम">DJ Sound System</span>
+          </div>
+          <div class="slide">
+            <svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice">
+              <rect width="800" height="400" fill="#0d0820" />
+              <g opacity=".7">
+                <polygon points="130,0 60,400 230,400" fill="#ff4f8b" />
+                <polygon points="330,0 260,400 430,400" fill="#4fc3ff" />
+                <polygon points="470,0 400,400 570,400" fill="#ffd36b" />
+                <polygon points="670,0 600,400 740,400" fill="#8b5cff" />
+              </g>
+              <g fill="#222" stroke="#f7d27a" stroke-width="3">
+                <circle cx="130" cy="14" r="20" />
+                <circle cx="330" cy="14" r="20" />
+                <circle cx="470" cy="14" r="20" />
+                <circle cx="670" cy="14" r="20" />
+              </g>
+              <rect y="340" width="800" height="60" fill="#150d2e" />
+              <g fill="#fff" opacity=".85">
+                <circle cx="90" cy="120" r="3" />
+                <circle cx="410" cy="200" r="3" />
+                <circle cx="540" cy="90" r="3" />
+                <circle cx="720" cy="230" r="3" />
+                <circle cx="250" cy="260" r="3" />
+              </g></svg
+            ><span class="cap" data-hi="आकर्षक लाइटिंग">Stunning Lighting</span>
+          </div>
+          <div class="slide">
+            <svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <linearGradient id="g4" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#7e150f" />
+                  <stop offset="1" stop-color="#e0a122" />
+                </linearGradient>
+              </defs>
+              <rect width="800" height="400" fill="url(#g4)" />
+              <rect y="310" width="800" height="90" fill="#4a0d0a" />
+              <rect
+                x="170"
+                y="290"
+                width="460"
+                height="30"
+                rx="6"
+                fill="#f7d27a"
+              />
+              <path
+                d="M250 290V150a150 150 0 0 1 300 0V290"
+                fill="none"
+                stroke="#fff4dc"
+                stroke-width="18"
+              />
+              <g fill="#ff4f8b">
+                <circle cx="250" cy="150" r="22" />
+                <circle cx="260" cy="90" r="22" />
+                <circle cx="300" cy="50" r="22" />
+                <circle cx="500" cy="50" r="22" />
+                <circle cx="540" cy="90" r="22" />
+                <circle cx="550" cy="150" r="22" />
+              </g>
+              <g fill="#ffd36b">
+                <circle cx="250" cy="215" r="18" />
+                <circle cx="400" cy="20" r="22" />
+                <circle cx="550" cy="215" r="18" />
+              </g>
+              <g fill="#fff">
+                <circle cx="400" cy="250" r="26" />
+                <path d="M370 320q30-75 60 0z" />
+              </g>
+              <g fill="#c2185b">
+                <path d="M330 320q20-60 40 0z" />
+                <path d="M430 320q20-60 40 0z" />
+              </g></svg
+            ><span class="cap" data-hi="शादी का मंच">Wedding Stage</span>
+          </div>
+          <button class="nv pv" id="pv" aria-label="Previous">‹</button
+          ><button class="nv nx" id="nx" aria-label="Next">›</button>
+          <div class="dots" id="dots"></div>
+        </div>
+        <p
+          class="note"
+          data-hi="ये डेमो इमेज हैं। असली इवेंट फोटो जल्द ही जोड़ी जाएँगी"
+        >
+          These are demo images. We will add real event photos soon
+        </p>
+      </div>
+    </section>
+    <div class="cta">
+      <h2 data-hi="अपना इवेंट आज ही बुक करें">Book Your Event Today</h2>
+      <p
+        data-hi="बस एक कॉल करें, हम आपकी requirement के अनुसार पूरा काम करेंगे।"
+      >
+        Just give us a call and we will do the full work as per your
+        requirement.
+      </p>
+      <a
+        class="btn b1"
+        href="tel:9759257975"
+        data-hi="📞 9759257975 पर कॉल करें"
+        >📞 Call 9759257975</a
+      >
+    </div>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2 data-hi="संपर्क करें">Contact Us</h2>
+        <p class="sub" data-hi="बुकिंग और जानकारी के लिए कॉल करें">
+          Call for bookings and enquiries
+        </p>
+        <div class="people">
+          <div class="person">
+            <div class="av">S</div>
+            <b>Dr. Soran Singh</b><small data-hi="प्रोपराइटर">Proprietor</small
+            ><a href="tel:9759257975">📞 9759257975</a
+            ><a href="tel:9639084652">📞 9639084652</a>
+          </div>
+          <div class="person">
+            <div class="av">A</div>
+            <b>Amit Kumar (Ramu)</b
+            ><small data-hi="कोऑर्डिनेटर">Coordinator</small
+            ><a href="tel:7017167862">📞 7017167862</a
+            ><a
+              class="wab"
+              href="https://wa.me/917017167862?text=Hello%2C%20I%20want%20to%20book%20for%20an%20event"
+              data-hi="💬 WhatsApp करें"
+              >💬 WhatsApp</a
+            >
+          </div>
+          <div class="person">
+            <div class="av">M</div>
+            <b>Mohvi Kumar</b><small data-hi="कोऑर्डिनेटर">Coordinator</small
+            ><a href="tel:8923209195">📞 8923209195</a
+            ><a
+              class="wab"
+              href="https://wa.me/918923209195?text=Hello%2C%20I%20want%20to%20book%20for%20an%20event"
+              data-hi="💬 WhatsApp करें"
+              >💬 WhatsApp</a
+            >
+          </div>
+        </div>
+        <div class="addr">
+          📍 <b data-hi="पता:">Address:</b>
+          <span
+            data-hi="अमानपुर रोड, नगला धुंधा, शिव मंदिर के सामने, ज़िला एटा – 207001"
+            >Amanpur Road, Nagla Dhunda, opposite Shiv Mandir, District Etah –
+            207001</span
+          ><br /><a
+            class="mapb"
+            href="https://share.google/tnZT81jecye3xo1es"
+            target="_blank"
+            rel="noopener"
+            data-hi="🗺️ Google Map पर देखें"
+            >🗺️ View on Google Maps</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <footer>© Shri Soran Singh Tent, DJ & Light House · Etah</footer>
+    <a
+      class="float wa"
+      href="https://wa.me/918923209195?text=Hello%2C%20I%20want%20to%20book%20for%20an%20event"
+      data-hi="💬 WhatsApp"
+      >💬 WhatsApp</a
+    ><a class="float" href="tel:9759257975" data-hi="📞 कॉल करें">📞 Call</a>
+
+    <script>
+      var els = document.querySelectorAll("[data-hi]");
+      els.forEach(function (e) {
+        e.setAttribute("data-en", e.innerHTML);
+      });
+      function setLang(l) {
+        els.forEach(function (e) {
+          e.innerHTML = e.getAttribute(l === "hi" ? "data-hi" : "data-en");
+        });
+        document.documentElement.lang = l;
+        document.getElementById("en").classList.toggle("on", l === "en");
+        document.getElementById("hi").classList.toggle("on", l === "hi");
+        try {
+          localStorage.setItem("lang", l);
+        } catch (e) {}
+      }
+      document.getElementById("en").onclick = function () {
+        setLang("en");
+      };
+      document.getElementById("hi").onclick = function () {
+        setLang("hi");
+      };
+      try {
+        if (localStorage.getItem("lang") === "hi") setLang("hi");
+      } catch (e) {}
+
+      var sl = document.querySelectorAll(".slide"),
+        dt = document.getElementById("dots"),
+        cur = 0,
+        tm;
+      sl.forEach(function (_, i) {
+        var d = document.createElement("i");
+        d.onclick = function () {
+          go(i);
+        };
+        dt.appendChild(d);
+      });
+      function go(n) {
+        cur = (n + sl.length) % sl.length;
+        sl.forEach(function (e, i) {
+          e.classList.toggle("on", i === cur);
+        });
+        dt.childNodes.forEach(function (e, i) {
+          e.classList.toggle("on", i === cur);
+        });
+        clearInterval(tm);
+        tm = setInterval(function () {
+          go(cur + 1);
+        }, 4000);
+      }
+      document.getElementById("pv").onclick = function () {
+        go(cur - 1);
+      };
+      document.getElementById("nx").onclick = function () {
+        go(cur + 1);
+      };
+      go(0);
+    </script>
+  </body>
+</html>
